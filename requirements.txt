@@ -1,0 +1,10 @@
+langgraph
+langchain-core
+langchain-groq
+langchain-ollama
+psycopg2-binary
+fastapi
+uvicorn
+python-dotenv
+streamlit
+typing-extensions
