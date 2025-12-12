@@ -8,3 +8,4 @@ uvicorn
 python-dotenv
 streamlit
 typing-extensions
+langsmith

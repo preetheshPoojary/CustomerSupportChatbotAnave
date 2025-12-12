@@ -9,6 +9,10 @@ class Settings:
     EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "tazarov/all-minilm-l6-v2-f32")
     LLM_MODEL = os.getenv("LLM_MODEL", "llama-3.1-8b-instant")
     TOP_K = int(os.getenv("TOP_K", "4"))
+    LANGCHAIN_TRACING_V2 = os.getenv("LANGCHAIN_TRACING_V2", "false")
+    LANGCHAIN_API_KEY = os.getenv("LANGCHAIN_API_KEY")
+    LANGCHAIN_PROJECT = os.getenv("LANGCHAIN_PROJECT", "hobbyst-decals-rag")
+
     
     @classmethod
     def validate(cls):
